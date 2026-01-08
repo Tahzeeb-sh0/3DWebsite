@@ -1,39 +1,37 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-   
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>3dwebsite</title>
-    <link rel="stylesheet" href="/src/style.css">
+    <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body class="bg-black">
-
-    <nav class="w-full py-5  bg-white flex ">
-      <div>
-        <img src="" alt="">
+    <nav class="w-full py-3 px-10 flex justify-between items-center bg-white">
+      <div class="flex items-center">
+        <img src="/png" alt="" />
       </div>
 
-      
-      <div class="flex gap-5 ">
-        <p>Home</p>
-        <p>About</p>
-        <p>Services</p>
-        <p>Contact</p>
-
+      <div class="flex gap-6 text-gray-700 font-medium">
+        <p class="cursor-pointer hover:text-red-500">Home</p>
+        <p class="cursor-pointer hover:text-red-500">About</p>
+        <p class="cursor-pointer hover:text-red-500">Services</p>
+        <p class="cursor-pointer hover:text-red-500">Contact</p>
       </div>
 
-    <button>SignUp</button>
       <div>
-
+        <button class="px-5 py-2 text-white rounded-lg bg-red-500 hover:bg-red-600">
+          SignUp
+        </button>
       </div>
     </nav>
-    <div value="canvas-container">
-
-
+    <div value="h-screen">
       <canvas id="canvas"></canvas>
     </div>
-   
+
+    <div class="h-screen"></div>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
